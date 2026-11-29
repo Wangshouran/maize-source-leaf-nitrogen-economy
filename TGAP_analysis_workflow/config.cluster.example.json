@@ -1,0 +1,14 @@
+{
+  "workflow": "TGAP analysis workflow",
+  "project_root": "/path/to/TGAP_analysis_workflow",
+  "inputs": {
+    "gene_library": "/path/to/gene_library.tsv",
+    "gff3": "/path/to/reference.gff3",
+    "raw_vcf": "/path/to/genotypes.vcf.gz",
+    "phenotype_file": "/path/to/phenotypes.tsv",
+    "sample_audit_file": "/path/to/sample_id_audit.tsv",
+    "reference_fasta": "/path/to/reference.fa",
+    "reference_fai": "/path/to/reference.fa.fai"
+  },
+  "output_dir": "results/tgap_analysis"
+}

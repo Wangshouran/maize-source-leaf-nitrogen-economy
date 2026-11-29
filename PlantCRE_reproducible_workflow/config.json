@@ -1,0 +1,16 @@
+{
+  "reference_genome": "data/reference.fa",
+  "gff3": "data/annotation.gff3",
+  "cdna_fasta": "data/transcripts.fa",
+  "motif_database": "motifs/motif_database.meme",
+  "plantcre_model": "models/plantcre_model.h5",
+  "quant_manifest": "input/quant_samples.tsv",
+  "gene_manifest": "input/gene_manifest.tsv",
+  "hotspots_file": "input/hotspots.tsv",
+  "work_dir": "results",
+  "expected_samples": null,
+  "batch_size": 256,
+  "chunk_size": 65536,
+  "top_n": 100,
+  "best_per_mutation_count": 20
+}

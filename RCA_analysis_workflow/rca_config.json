@@ -1,0 +1,15 @@
+{
+  "species": "Zea mays",
+  "reference_genome": "reference genome release used for the protein sequences",
+  "protein_fasta": "inputs/proteins.fa",
+  "isoforms_tsv": "inputs/isoforms.tsv",
+  "variants_tsv": "inputs/candidate_variants.tsv",
+  "source_sites_tsv": "inputs/source_sites_for_alignment.tsv",
+  "reference_proteins_fasta": "inputs/reference_proteins.fa",
+  "mafft_executable": "mafft",
+  "usalign_executable": "USalign",
+  "structures_dir": "results/structures",
+  "af2_input_dir": "results/AF2_inputs",
+  "results_dir": "results",
+  "local_rmsd_window": 5
+}

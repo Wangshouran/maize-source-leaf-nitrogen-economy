@@ -1,0 +1,2 @@
+numpy
+# Install TensorFlow/Keras in the validated PlantCRE environment.

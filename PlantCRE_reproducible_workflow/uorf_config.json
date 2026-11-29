@@ -1,0 +1,6 @@
+{
+  "gff3": "data/annotation.gff3",
+  "cdna_fasta": "data/transcripts.fa",
+  "gene_manifest": "input/uorf_gene_manifest.tsv",
+  "output_dir": "results/uORF"
+}
